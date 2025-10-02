@@ -1,0 +1,44 @@
+.header{
+    height: 34vh;
+    /* background-image: url('/header_img.png') ; */
+    background-color: rgba(226, 178, 33, 0.655);
+    border-radius: 5px;
+    margin: 30px auto;
+    background-size: contain;
+    position: relative;
+}
+.header-contents{
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5vw;
+    max-width: 80%;
+    bottom: 10%;
+    bottom: 20px;
+    left: 50px;
+    animation: forwards fadeIn 2s;
+
+}
+.header-contents h2{
+    font-size: max(2.5vw, 24px);
+    font-weight: 500;
+    color:rgb(255, 255, 255);
+}
+.header-contents p{
+    font-size: 1 vw;
+    color:rgb(19, 18, 18);
+}
+.header-contents button{
+    padding: 10px 20px;
+    font-size: 1vw;
+    background-color: #ffffff;
+    color: tomato;
+    border: none;
+    border-radius: 55px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.header-contents button:hover{
+    background-color: #000000;
+} 
